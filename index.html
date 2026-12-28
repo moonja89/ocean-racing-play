@@ -15,8 +15,8 @@
     <meta property="og:image:width" content="1774" />
     <meta property="og:image:height" content="887" />
     <meta property="og:image:alt" content="주황색 헬멧을 쓴 해달이 제트스키로 파도를 가르는 오션 레이싱" />
-    <script type="module" crossorigin src="/ocean-racing-play/assets/index-BbYHtN21.js"></script>
-    <link rel="stylesheet" crossorigin href="/ocean-racing-play/assets/index-_kwZ4Eld.css">
+    <script type="module" crossorigin src="/ocean-racing-play/assets/index-C_pymL-s.js"></script>
+    <link rel="stylesheet" crossorigin href="/ocean-racing-play/assets/index-CQ00H6XQ.css">
   </head>
   <body>
     <svg width="0" height="0" style="position: absolute" aria-hidden="true">
@@ -67,6 +67,10 @@
             fill="#ffda30"
             d="M6 2h12v3h5q0 8-7 8l-3 3v3h4v3H7v-3h4v-3l-3-3Q1 13 1 5h5zm0 5H3q1 4 4 4zm12 0-1 4q3 0 4-4Z"
           />
+        </symbol>
+        <symbol id="finger" viewBox="0 0 48 52">
+          <circle cx="20" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="3"/>
+          <path d="M16 31V12a4 4 0 0 1 8 0v11a3.6 3.6 0 0 1 7 1v1a3.6 3.6 0 0 1 7 1v2a3.5 3.5 0 0 1 7 0v6c0 6-4 10-5 15H19L5 33c-3-4 1-9 6-6z"/>
         </symbol>
       </defs>
     </svg>
@@ -128,16 +132,21 @@
         <div id="arrival" hidden></div>
         <button id="jump" hidden aria-label="파도 점프"><b></b><span><i></i></span><small>터치 · 위로 쓸기 ↑</small></button>
         <div id="controls" hidden>
-          <div class="gesture" aria-hidden="true">
-            <kbd>←</kbd>
-            <svg viewBox="0 0 48 52">
-              <circle cx="20" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="3"/>
-              <path d="M16 31V12a4 4 0 0 1 8 0v11a3.6 3.6 0 0 1 7 1v1a3.6 3.6 0 0 1 7 1v2a3.5 3.5 0 0 1 7 0v6c0 6-4 10-5 15H19L5 33c-3-4 1-9 6-6z"/>
-            </svg>
-            <kbd>→</kbd>
+          <div>
+            <div class="gesture" aria-hidden="true">
+              <kbd>←</kbd>
+              <svg><use href="#finger"/></svg>
+              <kbd>→</kbd>
+            </div>
+            좌우로 밀어 이동
           </div>
-          좌우로 밀어 이동
-          <small>파도가 오면 위로 쓸어 점프 ↑</small>
+          <div>
+            <div class="gesture upward" aria-hidden="true">
+              <svg><use href="#finger"/></svg>
+              <kbd>↑</kbd>
+            </div>
+            위로 쓸어 파도 점프
+          </div>
         </div>
         <div id="notice" role="status"></div>
         <div id="pickup" aria-hidden="true"><svg><use href="#star"/></svg>+1</div>
