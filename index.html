@@ -6,8 +6,8 @@
     <meta name="theme-color" content="#052444" />
     <link rel="icon" href="data:," />
     <title>오션 레이싱 · Ocean Racing</title>
-    <script type="module" crossorigin src="/ocean-racing-play/assets/index-Ly3PKKbA.js"></script>
-    <link rel="stylesheet" crossorigin href="/ocean-racing-play/assets/index-DABNmf9j.css">
+    <script type="module" crossorigin src="/ocean-racing-play/assets/index-CJAynVay.js"></script>
+    <link rel="stylesheet" crossorigin href="/ocean-racing-play/assets/index-B3aivkJY.css">
   </head>
   <body>
     <svg width="0" height="0" style="position: absolute" aria-hidden="true">
@@ -94,13 +94,13 @@
               </svg>
             </button>
           </div>
-          <div class="hint">닉네임과 최고 거리가 순위표에 공개돼요.</div>
+          <div class="hint">닉네임과 최고 거리, 점수가 순위표에 공개돼요.</div>
           <button type="submit" class="cta">입장하기</button>
         </form>
         <section id="dock">
-          <nav aria-label="코스별 현지 시각"></nav>
+          <div id="tour"><b id="departure"></b><span>달릴수록 바뀌는 바다, 다음엔 어디가 펼쳐질까?</span></div>
           <button id="start" class="cta" disabled>준비 중…</button>
-          <div class="help"><span id="best"></span>　·　드래그 또는 방향키</div>
+          <div class="help"><span id="best"></span>　·　좌우 드래그 또는 ← →</div>
         </section>
       </div>
       <div id="hud">
@@ -113,6 +113,9 @@
             <svg><use href="#pause" /></svg>
           </button>
         </div>
+        <div id="points"></div>
+        <div id="arrival" hidden></div>
+        <button id="jump" hidden aria-label="파도 점프"><b></b><span><i></i></span><small>터치 · SPACE</small></button>
         <div id="notice" role="status"></div>
         <div id="pickup" aria-hidden="true"><svg><use href="#star"/></svg>+1</div>
         <div id="speed" hidden></div>
@@ -134,7 +137,7 @@
             </div>
           </div>
           <button id="resume" class="cta">계속 달리기</button>
-          <button id="back">코스 선택</button>
+          <button id="back">처음으로</button>
         </section>
       </div>
       <dialog id="board" aria-labelledby="boardTitle">
