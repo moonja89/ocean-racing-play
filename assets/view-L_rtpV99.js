@@ -1,4 +1,4 @@
-import{S as U,c as A,C as G,L as B,H as Z,D as X,P as N,a as O,B as _,W as j,T as V,b as q,M,j as E,d as I,e as L,F as J,R as K,f as Q,g as $,h as ee,i as ae,k as te,l as oe,m as se}from"./index-DcpFpM49.js";const re=`uniform sampler2D coast, ripples;
+import{S as U,c as A,C as G,L as B,H as Z,D as X,P as N,a as O,B as _,W as j,T as V,b as q,M,j as E,d as I,e as L,F as J,R as K,f as Q,g as $,h as ee,i as ae,k as te,l as oe,m as se}from"./index-Ly3PKKbA.js";const re=`uniform sampler2D coast, ripples;
 uniform vec3 sea;
 uniform float horizon, night, aspect, drift, travel, tick, focal, playerX, cameraX, cameraZ, height, turn, isAir, turbo;
 varying vec2 pos;
